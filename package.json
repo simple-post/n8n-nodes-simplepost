@@ -49,13 +49,14 @@
 		]
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "0.57.5",
+		"@n8n/node-cli": "1.4.0",
 		"eslint": "9.32.0",
-		"n8n-workflow": "2.48.4",
+		"n8n-workflow": "3.4.0",
 		"prettier": "3.6.2",
 		"typescript": "5.9.3"
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
-	}
+	},
+	"packageManager": "pnpm@10.32.1"
 }

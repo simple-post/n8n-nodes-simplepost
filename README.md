@@ -104,7 +104,7 @@ Built and tested with n8n Node CLI 0.57.3 and n8n Workflow 2.48.2. The node uses
 Run these commands from the root of this repository.
 
 ```bash
-npm ci
+pnpm install --frozen-lockfile
 npm run lint
 npm test        # builds, then runs the node:test suite
 npm run dev     # starts n8n with the node loaded at http://localhost:5678
