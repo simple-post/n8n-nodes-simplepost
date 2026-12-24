@@ -222,7 +222,7 @@ const createPostFields: INodeProperties[] = [
 				type: 'json',
 				default: '{}',
 				description:
-					'Platform-specific options keyed by account ID, such as YouTube title, privacy, or Pinterest board',
+					'Platform-specific options keyed by account ID, such as a Pinterest board or TikTok privacy level',
 			},
 			{
 				displayName: 'Account Overrides (JSON)',

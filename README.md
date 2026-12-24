@@ -1,6 +1,8 @@
 # SimplePost for n8n
 
-Publish, schedule, or save social media posts as drafts from n8n with [SimplePost](https://simplepost.social). The node posts to every social account connected to your SimplePost workspace, including X, LinkedIn, Instagram, Facebook, Threads, TikTok, YouTube, Pinterest, Bluesky, Telegram, and DEV/Forem.
+Google requires SimplePost to keep YouTube in the signed-in web app. The MCP server, hosted API, CLI and external AI connectors cannot prepare, schedule or publish YouTube videos or access YouTube data. [Add YouTube to a scheduled post](https://docs.simplepost.social/youtube-web-app).
+
+Publish, schedule, or save social media posts as drafts from n8n with [SimplePost](https://simplepost.social). The node posts to supported social accounts connected to your SimplePost workspace, including X, LinkedIn, Instagram, Facebook, Threads, TikTok, Pinterest, Bluesky, Telegram, and DEV/Forem.
 
 The package contains two nodes:
 
@@ -45,7 +47,7 @@ To post a file produced earlier in the workflow (for example, an AI-generated im
 
 | Field                    | Purpose                                                                                                                           |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Account Options (JSON)   | Platform settings keyed by account ID, such as YouTube `title` and `privacyStatus`, Pinterest `boardId`, or TikTok `privacyLevel` |
+| Account Options (JSON)   | Platform settings keyed by account ID, such as Pinterest `boardId`, or TikTok `privacyLevel` |
 | Account Overrides (JSON) | A different `message`, `media`, or `thread` for specific accounts                                                                 |
 | Thread (JSON)            | Up to 24 additional segments after the main message                                                                               |
 | Image Fit                | Crop or blur-pad images a platform would reject. Requires image fitting on your SimplePost account                                |
